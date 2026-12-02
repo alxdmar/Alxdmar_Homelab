@@ -18,8 +18,8 @@ This homelab infrastructure was conceived as a passion project that sparked a ca
 The infraestructure separetes compute, network control and storage, with the porpuse of reducing cost and to be able to enforce security rules.
 
 ## Repository Structure
-1. ['docs/'](./docs)
-    * ['Architecture.md'](./docs/Architecture.md)
+1. [docs/](./docs)
+    * [Architecture.md](./docs/Architecture.md)
         - Physical Nodes
         - Hardware and software
         - Workloads
@@ -27,30 +27,30 @@ The infraestructure separetes compute, network control and storage, with the por
         - Security
         - Expected growth
 
-    * ['Standards.md'](./docs/Standards.md)
+    * [Standards.md](./docs/Standards.md)
         - naming conventions
         - vms, lxc and docker/podman rules.
         - backups policies
 
-    * ['Runbooks.md'](./docs/Runbooks.md)
+    * [Runbooks.md](./docs/Runbooks.md)
         - Operational rules
         - Maintenance
  
-    * ['Nas_Architecture.md'](./docs/Nas_Architecture.md)
+    * [Nas_Architecture.md](./docs/Nas_Architecture.md)
         - Storage philosophy
         - Backup tiers
         - Users
 
-    * ['Datasets.md'](./docs/Datasets.md)
+    * [Datasets.md](./docs/Datasets.md)
         - ZFS Layout
         - acces rules
         - Shares
         - Snapshots and replication Schedule
  
-1. ['Ansible'](./ansible/) (Under construction)
+1. [Ansible](./ansible/) (Under construction)
     * Playbooks
 
-1. ['services'](./services/)
+1. [services](./services/)
     * Per-service documentation
         - service name
         - host node
