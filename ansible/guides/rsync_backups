@@ -1,0 +1,15 @@
+rsync -avh --delete \
+  --no-acls --no-xattrs \
+  alx@192.168.0.46:/mnt/tank/alx/ \
+  /srv/dev-disk-by-uuid-c38d9944-6bae-4a03-bfb1-2e2512dfa548/Tank/
+
+rsync -navh \
+  alx@192.168.0.46:/mnt/tank/alx/ \
+  /srv/dev-disk-by-uuid-c38d9944-6bae-4a03-bfb1-2e2512dfa548/Tank/
+
+rsync -avh --progress \
+  --no-acls --no-xattrs \
+  --ignore-existing \
+  alx@192.168.0.46:/mnt/tank/alx/ \
+  /srv/dev-disk-by-uuid-c38d9944-6bae-4a03-bfb1-2e2512dfa548/Tank/
+`

@@ -1,0 +1,1 @@
+sudo mount -t cifs //192.168.0.50/archive nas -o username=alx,password=yugmag123,uid=alx,gid=alx,file_mode=0664,dir_mode=0775

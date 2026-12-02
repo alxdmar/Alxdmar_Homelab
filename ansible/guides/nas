@@ -1,0 +1,6 @@
+sudo mount -t cifs //nas/Tank /nas \
+  -o credentials=/root/.smbcred,\
+uid=1000,gid=1000,\
+file_mode=0664,dir_mode=0775,\
+vers=3.1.1,cache=strict
+
