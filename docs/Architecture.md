@@ -1,6 +1,15 @@
 # Architecture
 
-## Nodes
+## Physical Nodes
+
+## Hardware and Software
+
+### Aditional hardware
+* Unmanaged Switcher
+* Workstation (control plane) 
+
+
+## Workloads
 
 ### DNS 
 * Hardware
@@ -92,10 +101,6 @@
     - smb
     - nfs
     - backups
-
-### aditional hardware
-* Unmanaged Switcher
-* Workstation (control plane) 
 
 ## Network Topology
 

@@ -2,7 +2,6 @@
 
 This document is meant to describe the architecture, organization and design criteria to use my personal NAS. Its objective is to maintain the data organiced, predictible and sustainable for a long time, making backups easier and to control its growth.
 
----
 
 ## Objectives
 
@@ -11,19 +10,14 @@ This document is meant to describe the architecture, organization and design cri
 - Long time archival.
 - Reliable backups for music production.
 
----
 
-## General architecture.
+## Dataset architecture
 
-A single mirror pool with data sets for every usecase.
-
-see ./datasets.md
-
----
+['Datasets'](./Datasets.md)
 
 ## Backups
 
-there are 4 levels of backups for this architecture in oreder to adhere the backup policy to the 3-2-1 standard.
+4 levels of backups for this architecture in order to adhere the backup policy to the 3-2-1 standard.
 
 - Snapshots
     Snapshot of each data set.
@@ -34,7 +28,9 @@ there are 4 levels of backups for this architecture in oreder to adhere the back
 - Encrypted cloud backup
     For the most essential data using a free acount in google drive.
 
-Every dataset has its own backup schedule: see ./datasets.md
+Every dataset has its own backup schedule explained in ['Datasets'](./Datasets.md)
+
+## Disaster recovery
 
 ## Users
 
