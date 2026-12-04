@@ -1,21 +1,21 @@
-# Alx d'mar Homelab
+# Alx D'mar Homelab
 
-This homelab infrastructure was conceived as a passion project that sparked a career transition and countless hours of hands-on discovery. It serves as a continuously evolving testbed for systems engineering, networking, and DevSecOps practices—built with a strong focus on data sovereignty, service isolation, and Infrastructure as Code (IaC).
+This homelab infrastructure was conceived as a passion project that sparked a career transition and countless hours of hands-on discovery. It serves as a continuously evolving sandbox for systems engineering, networking, and DevSecOps practices—built with a strong focus on data sovereignty, service isolation, and Infrastructure as Code (IaC).
 
 ## Objectives
 * **Data Sovereignty:**
     Have complete control over my own data.
 * **Personal Service hosting:**
-    Self-host critical services withour vendor lock-in.
+    Self-host critical services without vendor lock-in.
 * **Security and isolation:**
-    Enfoce strict security rules.
-* **Reproductibility:**
+    Enforce strict security rules.
+* **Reproducibility:**
     Transition manual configuration to declarative through ansible.
 * **Learning:**
-    Aply my knowledge on a real workload, and explore automation tools.
+    Apply my knowledge on a real workload, and explore automation tools.
 
-## infraestructure
-The infraestructure separetes compute, network control and storage, with the porpuse of reducing cost and to be able to enforce security rules.
+## Infrastructure
+The infrastructure separates compute, network control and storage, with the purpose of reducing cost and to be able to enforce security rules.
 
 ## Repository Structure
 1. [docs/](./docs)
@@ -29,7 +29,7 @@ The infraestructure separetes compute, network control and storage, with the por
 
     * [Standards.md](./docs/Standards.md)
         - naming conventions
-        - vms, lxc and docker/podman rules.
+        - VMS, LXC and docker/podman rules.
         - backups policies
 
     * [Runbooks.md](./docs/Runbooks.md)
@@ -38,12 +38,12 @@ The infraestructure separetes compute, network control and storage, with the por
  
     * [Nas_Architecture.md](./docs/Nas_Architecture.md)
         - Storage philosophy
-        - Backup tiers
+        - Backups
         - Users
 
     * [Datasets.md](./docs/Datasets.md)
         - ZFS Layout
-        - acces rules
+        - access rules
         - Shares
         - Snapshots and replication Schedule
  
@@ -55,15 +55,15 @@ The infraestructure separetes compute, network control and storage, with the por
         - service name
         - host node
         - Exposure method
-        - Ip
+        - IP
         - ports
         - storage mounts
         - backups and restores
 
-## Core software stack:
+## Core Software Stack
 * **Operating systems**
     - Proxmox
-    - Truenas
+    - TrueNAS
     - Fedora
     - Debian
 
@@ -73,7 +73,7 @@ The infraestructure separetes compute, network control and storage, with the por
     - LXC
 
 * **Storage**
-    - ZFZ
+    - ZFS
     - NFS
     - SMB
 
@@ -91,9 +91,9 @@ The infraestructure separetes compute, network control and storage, with the por
 
 * **Automation**
     - Ansible
-    - Github
+    - GitHub
 
 * **Observability**
-    - Prometheous
+    - Prometheus
     - Loki
     - Grafana

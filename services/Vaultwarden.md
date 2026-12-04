@@ -1,7 +1,7 @@
-# Vaultwarden
+# Vaultwarden (1000)
 
 ## Architecture
-- Node: PVE-1
+- Node: PVE
 - Type: VM
 - Ports: NONE: except Cloudflared
 - Critical: YES

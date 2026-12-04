@@ -4,7 +4,13 @@
 
 ## Hardware and Software
 
-### Aditional hardware
+|Node|CPU|Ram|Storage|OS|
+|---|---|---|---|---|
+|DNS|J3355|4gb|64gb|Debian|
+|Nas|J3355|16gb|64gb+1tb(Mirror)|TrueNas|
+|PVE|i5 10500T|32gb|512gb|Proxmox|
+
+### Additional Hardware
 * Unmanaged Switcher
 * Workstation (control plane) 
 
@@ -12,95 +18,60 @@
 ## Workloads
 
 ### DNS 
-* Hardware
-   cpu = j3355
-   ram = 4GB
-   storage = 64gb ssd
-
-* Software
-    Os = Debian
-
 * Services
     - Adguard (native)
     - Nftables 
 
+### NAS
+* Services
+    - smb
+    - nfs
+    - backups
+
+
 ### PVE
-* Hardware
-   cpu= 10500T
-   ram= 32gb
-   storage= 512gb Nvme
-   aditional= Nas for aditional Storage
-
-* Software
-    Os = Proxmox
-    aditional = vms, lxc y docker
-
 * Virtual machines
 
-|id|Name|Os|vC|Ram|Storage|Type|
-|---|---|---|---|---|---|---|
-|1000|Vaultwarden|Alphine|1|512mb|10gb|VM|
-|1001|Podman|Fedora|4|8gb|80gb|VM|
-|1002|Docker|Debian|4|4gb|40gb|VM|
-|1003|Gaming|Debian|2|4gb|20gb|LXC|
-|1004|Jellyfin|Alphine|4|2gb|15gb|LXC|
-|1005|Downloads|Alphine|2|1gb|10gb|VM|
-|1006|Wordpress|Debian|2|2gb|20gb|VM|
-|9999|VPN|Debian|1|512mb|5gb|LXC|
-|500?|Efimeras|X|X|X|X|X|
+|id|Name|Os|vC|Ram|Storage|Type|ON|
+|---|---|---|---|---|---|---|---|
+|1001|Docker|Debian|4|4gb|80gb|VM|always|
+|1002|Vaultwarden|Alpine|1|512mb|10gb|VM|always|
+|1003|WordPress|Debian|2|4gb|40gb|VM|always|
+|1004|Docker-testing|Debian|4|4gb|40gb|VM|on-demand|
+|2001|Gaming|Debian|2|4gb|20gb|LXC|always|
+|2002|Jellyfin|Debian|4|1gb|15gb|LXC|always|
+|2003|Downloads|Alpine|2|1gb|10gb|LXC|always|
+|2008|Networking|Alpine|1|1gb|5gb|LXC|always|
+|900?|ephemeral|X|X|X|X|X|on-demand|
 
 * Services 
-- Vaultwarden
-	* Vaultwarden
-    * Cloudflared
 
-- Podman
-	* Dashy
-	* Readeck
-	* OpenGym
-	* File browser quantum
-    * (caddy o Nginix Proxy Manager)
+|Service|Host|Exposure|Details|
+|---|---|---|---|
+|Vaultwarden|1000|Wan (Cloudflared)|[Vaultwarden](../services/Vaultwarden.md)|
+|Dashy|1001|Lan|[Dashy](../service/Dashy.md)|
+|Readeck|1001|Lan|[Readeck](../services/Readeck.md)|
+|Opengym|1001|Lan|[Opengym](../services/Opengym.md)|
+|FileBrowser|1001|Lan|[FileBrowser](../services/FileBrowserQuantum.md)|
+|Nginx|1001|Lan|[Nginx](../services/Nginx.md|
+|Vaultwarden|1000|Wan (cloudflared)|[Vaultwarden](../services/Vaultwarden.md)|
+|Vaultwarden|1000|Wan (cloudflared)|[Vaultwarden](../services/Vaultwarden.md)|
+|Vaultwarden|1000|Wan (cloudflared)|[Vaultwarden](../services/Vaultwarden.md)|
+|Minecraft|1003|Lan|[MinecraftBserver](../services/MinecraftBserver.md)|
+|Jellyfin|1004|Lan|[Jellyfin](../services/Jellyfin.md)|
+|Vaultwarde|1000|Lan|[Vaultwarden](../services/Vaultwarden.md)|
+|Vaultwarde|1000|Lan|[Vaultwarden](../services/Vaultwarden.md)|
+|Vaultwarde|1000|Lan|[Vaultwarden](../services/Vaultwarden.md)|
+|WordPress|1006|Wan (Cloudflared)|[WordPress](../services/Wordpress.md)|
+|Nginx|1006|Wan (cloudflared)|[Nginx](../services/Nginx.md|
+|tailscale exit node|9999|VPN|[Tailscale](../services/Tailscale.md)|
+|Adguard|1000|Lan|[Vaultwarden](../services/Vaultwarden.md)|
 	* Grafana,Loki,prometeus
-
-- Docker
-	* Jenkins
-	* Github runner
-
-- Gaming
-	* Minecraft
-	* Terraria
-
-- Jellyfin 
-	* Jellyfin
 
 - Downloads
 	* Youtube-dwl
 	* Transmission
 	* SoulSeek
-
-- Wordpress
-	* Webpages
-    * Nginix
-    * Cloudflared
-
-- VPN
-	* Tailscale(uninstall when firewall is avilable)
-
-
-### NAS
-* Hardware
-   cpu= j3355
-   ram= 16gb
-   storage= 64gb
-   aditional= 1Tb Mirror
-
-* Software
-    Os = Truenas
-
-* Services
-    - smb
-    - nfs
-    - backups
 
 ## Network Topology
 
